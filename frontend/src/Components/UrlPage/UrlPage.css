@@ -1,0 +1,40 @@
+.video-wrapper {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+
+.video-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.video-controls span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.video-controls input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.video-controls button {
+  padding: 6px 12px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.video-controls button:hover {
+  background: #3578c8;
+}
